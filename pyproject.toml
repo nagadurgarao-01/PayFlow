@@ -1,0 +1,26 @@
+[project]
+name = "payflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kothem Naga Durga Rao", email = "kothemnagadurgarao@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.167.0",
+    "fastmcp>=4.2.8",
+    "mcp[cli]>=2.3.0",
+    "openai>=3.66.0",
+    "pydantic>=2.14.4",
+    "redis>=8.2.0",
+    "stripe>=17.1.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+payflow = "payflow:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
