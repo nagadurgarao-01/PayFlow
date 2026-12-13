@@ -8,13 +8,17 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "create-agent>=0.0.3",
     "fastapi>=0.167.0",
     "fastmcp>=4.2.8",
+    "langchain>=1.6.0",
+    "langchain-google-genai>=4.6.0",
     "mcp[cli]>=2.3.0",
     "openai>=3.66.0",
     "pydantic>=2.14.4",
     "redis>=8.2.0",
     "stripe>=17.1.0",
+    "tools>=1.0.39",
     "uvicorn>=0.56.0",
 ]
 
